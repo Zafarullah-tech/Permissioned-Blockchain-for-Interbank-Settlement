@@ -1,0 +1,26 @@
+{
+  "Zafar": {
+    "username": "Zafar",
+    "password_hash": "df9a772deadc54351c0f055b968a6902700b0814e1782d750df56f1e926f881e",
+    "bank_name": "ZafarBank",
+    "role": "authority",
+    "created_at": "2026-02-10T01:59:39.994679",
+    "is_active": true
+  },
+  "Ebad": {
+    "username": "Ebad",
+    "password_hash": "74876ed61e84eeeb375c63e04ba262f25896a62e66a8439163eabd07107a53df",
+    "bank_name": "EbadBank",
+    "role": "bank",
+    "created_at": "2026-02-10T02:00:58.528862",
+    "is_active": true
+  },
+  "Rao": {
+    "username": "Rao",
+    "password_hash": "00b27700c50578136125a636c2714d0e49c1dd80ed38efae4ebfc94dfe0f999b",
+    "bank_name": "RaoBank",
+    "role": "bank",
+    "created_at": "2026-02-10T02:01:37.580211",
+    "is_active": true
+  }
+}
